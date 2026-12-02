@@ -1,6 +1,6 @@
 # News · Third-party components
 
-News is © 2026 Tintako. It includes the following open-source components. The list comes from the release build's runtime dependencies (News 1.13); the full licence texts are in the app under Settings → About → Open-source licenses.
+News is © 2026 Tintako. It includes the following open-source components. The list comes from the release build's runtime dependencies (News 2.1); the full licence texts are in the app under Settings → Open-source licenses.
 
 | Component | Version | Licence | Source |
 |---|---|---|---|
@@ -18,11 +18,15 @@ News is © 2026 Tintako. It includes the following open-source components. The l
 | Accompanist Drawable Painter | 0.32.0 | Apache 2.0 | https://github.com/google/accompanist |
 | OkHttp | 4.12.0 | Apache 2.0 | https://github.com/square/okhttp |
 | Okio | 3.9.0 | Apache 2.0 | https://github.com/square/okio |
+| Public Suffix List (publicsuffixes.gz, bundled with OkHttp) | as shipped with OkHttp 4.12.0 | MPL 2.0 | https://publicsuffix.org |
 | Guava ListenableFuture | 1.0 | Apache 2.0 | https://github.com/google/guava |
 | AutoValue annotations | 1.6.3 | Apache 2.0 | https://github.com/google/auto |
 | ZXing core | 3.5.3 | Apache 2.0 | https://github.com/zxing/zxing |
 | Readability4J | 1.0.8 | Apache 2.0 | https://github.com/dankito/Readability4J |
 | jsoup | 1.18.3 | MIT | https://jsoup.org |
 | SLF4J API | 1.7.25 | MIT | https://www.slf4j.org |
-| Tabler Icons | — | MIT | https://tabler.io/icons |
 | Lato (font) | — | SIL Open Font License 1.1 | https://www.latofonts.com |
+
+Public Suffix List NOTICE (from OkHttp): publicsuffixes.gz is compiled from The Public Suffix List (https://publicsuffix.org/list/public_suffix_list.dat). It is subject to the terms of the Mozilla Public License, v. 2.0 (https://mozilla.org/MPL/2.0/).
+
+The icons are Tintako's own (the "Papir" set).

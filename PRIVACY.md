@@ -1,7 +1,7 @@
 # News · Privacy Policy
 
 Developer: Tintako · Croatia · app@tintako.com
-Effective 21 November 2026. This policy says the same as Privacy in the app (Settings → About → Privacy).
+Effective 30 November 2026. This policy says the same as Privacy in the app (Settings → Privacy).
 
 ## The short version
 News collects no personal data. There are no accounts, ads, analytics or crash reports, and it doesn't use Google services. Your data never reaches Tintako, and nothing is shared with third parties.
@@ -10,7 +10,7 @@ News collects no personal data. There are no accounts, ads, analytics or crash r
 Tintako, app@tintako.com. Tintako runs no servers for the app and receives no data from it.
 
 ## What the app stores, and where
-Only on your phone, in the app's private storage: the sources you follow, which stories you've read, your saved stories (their text and, if pictures are on, their pictures) and your settings. The app is left out of phone backups, so none of it is copied to a cloud. Uninstall the app or clear its data and everything is gone.
+Only on your phone, in the app's private storage: the sources you follow, which stories you've read, your saved stories (their text and, if pictures are on, their pictures) and your settings. The app is left out of phone backups, so none of it is copied to a cloud. Uninstall the app or clear its data and everything is gone. To clean up text that a site repeats in every story, the app also keeps short fingerprints of such lines, never the text itself.
 
 ## Permissions, and what each is for
 - **Internet:** to download feeds, articles and pictures.

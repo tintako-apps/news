@@ -13,10 +13,11 @@ A calm news reader made for E Ink. You choose the sources, and there is no accou
 - **Add source:** on Following, tap the black + and type a site's link or its RSS link; the app finds the feed
 - **QR scan:** send a link from your computer by scanning it, with a flashlight for dark rooms
 - **RSS links:** other apps can open RSS and Atom links with News; you follow the source with a tap on +
-- **Clean reader:** articles without the clutter around them
+- **Clean reader:** articles without the clutter around them; text a site repeats in every story, such as picture captions, is left out on its own
 - **Reading options:** text size, Lato or serif font, and a switch for pictures
 - **Saved:** keep stories for offline reading
 - **Offline:** shows when the news was last updated
+- **Calm on E Ink:** lists stop when you lift your finger, nothing slides or blinks, and the screen stays still when you are not using it
 
 **Languages:** English, German, French, Spanish, Italian, Portuguese, Dutch, Polish, Czech
 
