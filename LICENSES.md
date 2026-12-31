@@ -1,6 +1,6 @@
 # News · Third-party components
 
-News is © 2026 Tintako. It includes the following open-source components. The list comes from the release build's runtime dependencies (News 2.1); the full licence texts are in the app under Settings → Open-source licenses.
+News is © 2026 Tintako. It includes the following open-source components. The list comes from the release build's runtime dependencies (News 2.2); the full licence texts are in the app under Settings → Open-source licenses.
 
 | Component | Version | Licence | Source |
 |---|---|---|---|

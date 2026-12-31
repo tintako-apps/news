@@ -11,6 +11,7 @@ A calm news reader made for E Ink. You choose the sources, and there is no accou
 - **Today:** the newest stories from all the sources you follow
 - **Following:** manage your sources
 - **Add source:** on Following, tap the black + and type a site's link or its RSS link; the app finds the feed
+- **Reading direction:** left to right or right to left, chosen for each source when you add it
 - **QR scan:** send a link from your computer by scanning it, with a flashlight for dark rooms
 - **RSS links:** other apps can open RSS and Atom links with News; you follow the source with a tap on +
 - **Clean reader:** articles without the clutter around them; text a site repeats in every story, such as picture captions, is left out on its own
